@@ -19,7 +19,7 @@ The current preprocessing code gives each ConvLSTM sample a sequence length of o
 
 | Path | Purpose |
 | --- | --- |
-| `atari2600/` | Stella Atari emulator and the game ROM files included in the repository. |
+| `Atari 2600/` | Stella Atari emulator files and the `ROMS/` directory. |
 | `prjKeyScreen/` | Visual Basic 6 screenshot/data-capture application. Captured data is expected under `prjKeyScreen/Data/`. |
 | `prepare.py` | Selects a game/model, loads captured images, resizes and converts them to grayscale, and writes NumPy datasets. |
 | `train.py` | Defines the Conv2D and ConvLSTM2D models, trains the selected model, and saves its weights. |
@@ -33,7 +33,7 @@ The current preprocessing code gives each ConvLSTM sample a sequence length of o
 
 On Windows:
 
-1. Start the Stella emulator from `atari2600/`.
+1. Start the Stella emulator from `Atari 2600/`.
 2. Start the `prjKeyScreen` application.
 3. Play the selected game while the capture application records screenshots and action labels.
 4. Check that the captured files are present in `prjKeyScreen/Data/` before continuing.
