@@ -54,7 +54,7 @@ def action_keys_Convert_Enduro(key):
         newkey = '4'
     elif key == '14':
         newkey = '7'
-    elif key == '14':
+    elif key == '15':
         newkey = '8'
     elif key == '16':
         newkey = '5'
@@ -95,7 +95,7 @@ def action_keys_Convert_SpaceInvaders(key):
         newkey = '5'
     elif key == '13':
         newkey = '0'
-    elif key == '14':
+    elif key == '15':
         newkey = '0'
     elif key == '14':
         newkey = '0'
@@ -140,7 +140,7 @@ def action_keys_text(key):
         key_text = 'Down-Fire       :'
     elif key == '14':
         key_text = 'Up-Right-Fire   :'
-    elif key == '14':
+    elif key == '15':
         key_text = 'Up-Left-Fire    :'
     elif key == '16':
         key_text = 'Down-Right-Fire :'
